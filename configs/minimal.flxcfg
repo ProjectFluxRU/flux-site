@@ -1,0 +1,27 @@
+#FLUX_VISUALS_CFG_V1
+#Minimal clean preset
+hitParticles=false
+critRing=false
+dmgNumbers=false
+hitSound=false
+autoSprint=true
+thud.enabled=false
+wm.show=true
+wm.nick=true
+wm.srv=false
+wm.fps=false
+wm.xyz=true
+ks.show=false
+arm.show=false
+pot.show=false
+cmb.show=false
+hat=false
+wings=false
+halo=false
+trail=false
+fullbright=true
+ke.en=false
+aura=false
+zoom.en=true
+w.kills=false
+w.sess=false

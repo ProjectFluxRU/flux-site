@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Конфиги — FluxVisuals</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="icon_big.png">
+<style>
+  .cfg-wrap{max-width:1080px;margin:0 auto;padding:120px 24px 40px}
+  .cfg-hero{text-align:center;margin-bottom:56px}
+  .cfg-hero img{width:64px;border-radius:14px;margin-bottom:18px}
+  .cfg-hero h1{font-size:clamp(30px,4.5vw,48px);font-weight:800}
+  .cfg-hero p{color:var(--dim);margin-top:12px}
+  .cfg-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:56px}
+  .cfg-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px;margin-bottom:56px}
+  .cfg-card{border:1px solid var(--line);border-radius:14px;padding:22px;background:rgba(255,255,255,.025);display:flex;flex-direction:column;gap:8px;transition:border-color .3s,transform .3s}
+  .cfg-card:hover{border-color:rgba(124,92,255,.4);transform:translateY(-3px)}
+  .cfg-card b{font-size:16px}
+  .cfg-card span{color:var(--dim);font-size:13.5px;flex:1}
+  code{background:rgba(124,92,255,.12);border:1px solid rgba(124,92,255,.25);border-radius:6px;padding:2px 7px;font-size:13px}
+  .cfg-empty{text-align:center;color:var(--dim);border:1px dashed var(--line);border-radius:14px;padding:40px}
+  @media(max-width:820px){.cfg-steps{grid-template-columns:1fr}}
+</style>
+</head>
+<body id="top">
+<div id="preloader"><img src="icon_big.png" alt=""><span>FLUXVISUALS</span></div>
+
+<nav id="nav">
+  <a class="brand" href="index.html"><img src="icon_big.png" alt=""><b>FluxVisuals</b><span class="ver">v1.3.0</span></a>
+  <div class="links">
+    <a href="index.html#features" data-en="Features" data-ru="Фичи">Фичи</a>
+    <a href="index.html#gallery" data-en="Screenshots" data-ru="Скрины">Скрины</a>
+    <a href="configs.html" data-en="Configs" data-ru="Конфиги">Конфиги</a>
+    <a href="index.html#install" data-en="Install" data-ru="Установка">Установка</a>
+    <a href="index.html#faq" data-en="FAQ" data-ru="ЧАВО">ЧАВО</a>
+  </div>
+  <div class="nav-right">
+    <button id="langBtn" class="lang-btn">
+      <svg class="fl-ru" viewBox="0 0 9 6"><rect width="9" height="6" fill="#fff"/><rect y="2" width="9" height="2" fill="#0039A6"/><rect y="4" width="9" height="2" fill="#D52B1E"/></svg>
+      <svg class="fl-en" viewBox="0 0 20 14"><rect width="20" height="14" fill="#B22234"/><rect y="2" width="20" height="1.1" fill="#fff"/><rect y="4.2" width="20" height="1.1" fill="#fff"/><rect y="6.4" width="20" height="1.1" fill="#fff"/><rect y="8.6" width="20" height="1.1" fill="#fff"/><rect y="10.8" width="20" height="1.1" fill="#fff"/><rect width="8" height="7" fill="#3C3B6E"/></svg>
+      <span id="langLbl">RU</span>
+    </button>
+    <a class="btn btn-sm btn-primary" href="https://t.me/projectfluxru" target="_blank">Telegram</a>
+  </div>
+</nav>
+
+<div class="cfg-wrap">
+  <div class="cfg-hero">
+    <img class="hero-logo" src="icon_big.png" alt="FluxVisuals">
+    <h1><span data-en="Shared configs" data-ru="Общие конфиги">Общие конфиги</span></h1>
+    <p data-en="One file — and your FluxVisuals looks exactly like someone else's. Setup, colors, HUD layout." data-ru="Один файл — и твой FluxVisuals выглядит точь-в-точь как у другого. Настройки, цвета, раскладка HUD.">Один файл — и твой FluxVisuals выглядит точь-в-точь как у другого. Настройки, цвета, раскладка HUD.</p>
+  </div>
+
+  <section>
+    <h2 class="sec-t reveal" data-en="How it works" data-ru="Как это работает">Как это работает</h2>
+    <div class="cfg-steps">
+      <div class="step reveal"><span class="step-n">1</span><h3 data-en="Set everything up in game" data-ru="Настрой всё в игре">Настрой всё в игре</h3><p data-en="Open ClickGUI, tweak effects, colors and drag the HUD." data-ru="Открой ClickGUI, настрой эффекты, цвета, перетащи HUD.">Открой ClickGUI, настрой эффекты, цвета, перетащи HUD.</p></div>
+      <div class="step reveal"><span class="step-n">2</span><h3 data-en="Export or grab a file" data-ru="Экспортируй или забери файл">Экспортируй или забери файл</h3><p data-en="Configs live in <code>config/fluxvisuals/*.flxcfg</code>. Download someone's file and drop it there." data-ru="Конфиги лежат в <code>config/fluxvisuals/*.flxcfg</code>. Скачай чужой файл и закинь туда.">Конфиги лежат в <code>config/fluxvisuals/*.flxcfg</code>. Скачай чужой файл и закинь туда.</p></div>
+      <div class="step reveal"><span class="step-n">3</span><h3 data-en="Import in ClickGUI" data-ru="Импортируй в ClickGUI">Импортируй в ClickGUI</h3><p data-en="In ClickGUI: Configs → Import, pick the .flxcfg — done." data-ru="В ClickGUI: Конфиги → Импорт, выбери .flxcfg — готово.">В ClickGUI: Конфиги → Импорт, выбери .flxcfg — готово.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="sec-t reveal" data-en="Download configs" data-ru="Скачать конфиги">Скачать конфиги</h2>
+    <div class="cfg-grid">
+      <div class="cfg-card reveal"><b data-en="Default" data-ru="Дефолт">Дефолт</b><span data-en="Clean look as shipped: soft purple, standard HUD." data-ru="Чистый вид как из коробки: мягкий фиолетовый, стандартный HUD.">Чистый вид как из коробки: мягкий фиолетовый, стандартный HUD.</span><a class="btn btn-sm btn-ghost" href="configs/default.flxcfg" download data-en="Download" data-ru="Скачать">Скачать</a></div>
+      <div class="cfg-card reveal"><b data-en="PvP / Red" data-ru="PvP / Red">PvP / Red</b><span data-en="Aggressive red accent, compact HUD for 1.8-style fights." data-ru="Агрессивный красный акцент, компактный HUD для файтов в стиле 1.8.">Агрессивный красный акцент, компактный HUD для файтов в стиле 1.8.</span><a class="btn btn-sm btn-ghost" href="configs/pvp-red.flxcfg" download data-en="Download" data-ru="Скачать">Скачать</a></div>
+      <div class="cfg-card reveal"><b data-en="Anarchy" data-ru="Анархия">Анархия</b><span data-en="Max visuals: trails, aura, kill effect, full HUD." data-ru="Максимум визуала: шлейфы, аура, килл-эффект, полный HUD.">Максимум визуала: шлейфы, аура, килл-эффект, полный HUD.</span><a class="btn btn-sm btn-ghost" href="configs/anarchy.flxcfg" download data-en="Download" data-ru="Скачать">Скачать</a></div>
+      <div class="cfg-card reveal"><b data-en="Minimal" data-ru="Минимал">Минимал</b><span data-en="Almost nothing on screen — watermark and coords only." data-ru="Почти пустой экран — только ватермарка и координаты.">Почти пустой экран — только ватермарка и координаты.</span><a class="btn btn-sm btn-ghost" href="configs/minimal.flxcfg" download data-en="Download" data-ru="Скачать">Скачать</a></div>
+    </div>
+    <div class="cfg-empty reveal">
+      <p data-en="Want to share your own config? Post the .flxcfg file in our Telegram — we'll add it to this page." data-ru="Хочешь поделиться своим конфигом? Кинь .flxcfg файл в наш Telegram — добавим его на эту страницу.">Хочешь поделиться своим конфигом? Кинь .flxcfg файл в наш Telegram — добавим его на эту страницу.</p>
+      <a class="btn btn-primary" href="https://t.me/projectfluxru" target="_blank" style="margin-top:14px" data-en="Share in Telegram" data-ru="Поделиться в Telegram">Поделиться в Telegram</a>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <a class="brand" href="index.html"><img src="icon_big.png" alt=""><b>FluxVisuals</b><span class="ver">v1.3.0</span></a>
+  <span data-en="Free visual mod for Minecraft. Not affiliated with Mojang." data-ru="Бесплатный визуал-мод для Minecraft. Не связан с Mojang.">Бесплатный визуал-мод для Minecraft. Не связан с Mojang.</span>
+  <a href="https://t.me/projectfluxru" target="_blank">t.me/projectfluxru</a>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
